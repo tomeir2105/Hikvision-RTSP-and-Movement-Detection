@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+.venv/
+venv/
+env/
+
+# Local credentials and environment
+.env
+.env.*
+*.local
+
+# Hikvision/generated working folders
+hikvision_*/
+hikvision_motion_only/
+motion_tmp/
+.motion_tmp/
+snapshots/
+
+# Generated media
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+
+# Generated reports/manifests
+motion_*.csv
+*_motion_intervals.csv
+manifest.csv
+
+# Logs and scratch files
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+Desktop.ini
