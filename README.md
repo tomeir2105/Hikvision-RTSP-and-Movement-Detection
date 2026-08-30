@@ -7,6 +7,14 @@ Utilities for working with Hikvision camera playback:
 - Scan RTSP playback directly and download only motion clips.
 - Download temporary clips from a Hikvision manifest, keep only segments with motion, and write a CSV report.
 
+## Use Cases
+
+- Review overnight or morning camera footage without watching hours of quiet video.
+- Export only motion-triggered clips for security review, evidence collection, or incident follow-up.
+- Build a CSV timeline of detected movement with UTC start and end times.
+- Reduce storage usage by keeping motion segments instead of full camera downloads.
+- Tune motion sensitivity for different scenes, such as driveways, entrances, yards, or low-light footage.
+
 ## Requirements
 
 - Windows PowerShell, for `hikvision_pull_morning.ps1`
