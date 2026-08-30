@@ -39,6 +39,16 @@ The scripts create the folders they need before writing files:
 
 Generated folders and media files are ignored by Git.
 
+## Project Files
+
+- `hikvision_pull_morning.ps1`: PowerShell helper that searches the Hikvision camera for recorded clips in a time range, writes `manifest.csv`, checks available disk space, and downloads the matching clips.
+- `detect_motion.py`: Scans local video files or folders with OpenCV and writes detected motion intervals to a CSV file. It can also save snapshot images for detected motion.
+- `pull_motion_only.py`: Connects directly to Hikvision RTSP playback, detects motion in the requested time window, writes a motion interval CSV, and optionally downloads only the detected motion clips.
+- `download_motion_from_manifest.py`: Reads a manifest created from the camera search, downloads each clip temporarily, detects motion, and keeps only clips or exact ranges that contain motion.
+- `requirements.txt`: Lists the Python dependency needed by the motion detection scripts.
+- `.gitignore`: Keeps generated videos, camera output folders, temporary files, snapshots, reports, credentials, and Python cache files out of Git.
+- `README.md`: Documents setup, usage, generated folders, project files, and tuning options.
+
 ## Scripts
 
 ### Pull a Time Range from the Camera
