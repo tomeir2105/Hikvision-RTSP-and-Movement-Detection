@@ -196,6 +196,10 @@ def main() -> int:
     parser.add_argument("--post-buffer", type=float, default=5.0, help="Seconds to include after motion")
     args = parser.parse_args()
 
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    if args.snapshots:
+        args.snapshots.mkdir(parents=True, exist_ok=True)
+
     movies = iter_movies(args.input)
     print(f"Scanning {len(movies)} movie(s)")
 

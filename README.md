@@ -26,8 +26,18 @@ Utilities for working with Hikvision camera playback:
 Install Python dependencies:
 
 ```powershell
-pip install opencv-python
+pip install -r requirements.txt
 ```
+
+## Project Folders
+
+The scripts create the folders they need before writing files:
+
+- `--out-dir` folders for downloaded motion clips and interval CSV files
+- `--temp-dir` folders for temporary camera downloads
+- `--snapshots` folders for optional motion snapshot images
+
+Generated folders and media files are ignored by Git.
 
 ## Scripts
 
