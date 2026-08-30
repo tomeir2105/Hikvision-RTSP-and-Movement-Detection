@@ -1,5 +1,7 @@
 # Hikvision RTSP and Movement Detection
 
+This project is designed for Hikvision cameras. It helps download recorded video from a specific time range, analyze the footage, and identify or export only the video segments that contain motion.
+
 Utilities for working with Hikvision camera playback:
 
 - Pull recorded clips from a Hikvision camera into a local folder.
